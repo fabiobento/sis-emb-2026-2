@@ -57,7 +57,7 @@ def main():
     tty.setraw(escravo)                       # sem eco nem tradução de fim de linha
     print(f"Porta virtual criada: {os.ttyname(escravo)}   (Ctrl+C encerra)")
 
-    if not a.sem_boot:                        # imita o que o ESP32 cospe ao resetar
+    if not a.sem_boot:                        # imita o que o ESP32 escreve ao resetar
         os.write(mestre, b"ets Jun  8 2016 00:22:57\r\n\r\nrst:0x1 (POWERON_RESET),boot:0x13\r\n")
 
     periodo = 1.0 / FS_HZ
